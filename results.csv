@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Alcohol is not reimbursed: Draft beer 0.5 l, Plum brandy 0.03 l."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services cost 480.00 EUR, over the 200 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance."
+3,accommodation,110.00,APPROVED,"Accommodation at 110.00 EUR per night, within the 120 EUR limit. The claim matches the document from Hotel Centar Lux (110.00 EUR)."
+4,meal,60.00,APPROVED,"Meal with client Omega Ltd, within the 80 EUR limit. The claim matches the document from Terasa Restaurant (60.00 EUR)."
+5,services,150.00,APPROVED,Services purchase within the 200 EUR limit. The claim matches the document from Sunce Hotel (150.00 EUR).
+6,meal,25.00,APPROVED,Meal within the 30 EUR limit. The claim matches the document from Mala Kuhinja Bistro (25.00 EUR).
+7,software,80.00,APPROVED,Software purchase within the 200 EUR limit. The claim matches the document from Travel Tech d.o.o. (80.00 EUR).
+8,meal,18.00,MANUAL_REVIEW,"The same document (Kod Lale Restaurant, no. 33311/2026) is also attached to claim 23. Check which claim is valid and pay only once."
+9,meal,95.00,REJECTED,"The meal with client Delta Ltd costs 95.00 EUR, over the 80 EUR limit."
+10,equipment,90.00,REJECTED,"Personal expenses are not reimbursed: Video game, sports simulation."
+11,services,60.00,REJECTED,There is no clear business purpose. The claim states misc which is too vague to establish a business purpose.
+12,equipment,200.00,APPROVED,Equipment purchase within the 200 EUR limit. The claim matches the document from Office Market d.o.o. (200.00 EUR).
+13,transport,10.00,REJECTED,"The claim is for 30.00 EUR, but the document shows 10.00 EUR."
+14,software,49.00,APPROVED,Software purchase within the 200 EUR limit. The claim matches the document from DesignKit Studio OÜ (49.00 EUR).
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note (TechShop d.o.o.). Check that the original purchase was reimbursed and that the refund is deducted.
+16,accommodation,115.00,APPROVED,"Accommodation at 115.00 EUR per night, within the 120 EUR limit. The claim matches the document from Hotel Alpenblick (115.00 EUR)."
+17,accommodation,140.00,APPROVED,"Accommodation at 110.00 EUR per night, within the 120 EUR limit. The claim matches the document from Hotel Centar Lux (140.00 EUR)."
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services cost 450.00 EUR, over the 200 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance."
+19,meal,24.80,APPROVED,"Meal with client Muller GmbH, within the 80 EUR limit. The claim matches the document from The Brew Café (24.80 EUR)."
+20,transport,14.00,APPROVED,Taxi ride with a business purpose. The claim matches the document from Taxi Brzi d.o.o. (14.00 EUR).
+21,services,40.00,MANUAL_REVIEW,"The same document (Print Studio Plus, no. 32782/2026) is also attached to claim 25. Check which claim is valid and pay only once."
+22,accommodation,300.00,REJECTED,"Accommodation costs 150.00 EUR per night, over the 120 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,"The same document (Kod Lale Restaurant, no. 33311/2026) is also attached to claim 8. Check which claim is valid and pay only once."
+24,transport,9.00,APPROVED,Public transport is always approved. The claim matches the document from Airport Express Bus Kft. (9.00 EUR).
+25,services,40.00,MANUAL_REVIEW,"The same document (Print Studio Plus, no. 32782/2026) is also attached to claim 21. Check which claim is valid and pay only once."
+26,services,150.00,APPROVED,Services purchase within the 200 EUR limit. The claim matches the document from EduPoint d.o.o. (150.00 EUR).
+27,services,100.00,APPROVED,Services purchase within the 200 EUR limit. The claim matches the document from Rec Translation Agency (100.00 EUR).
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, over the 30 EUR limit."
+29,other,45.00,REJECTED,"There is no clear business purpose. The claim text only says expenses, which is vague and does not show a clear business purpose."
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services cost 530.00 EUR, over the 200 EUR limit for automatic approval. Check that the purchase was needed and agreed in advance."
+31,services,35.00,APPROVED,Services purchase within the 200 EUR limit. The claim matches the document from Coworking Hub Ljubljana d.o.o. (35.00 EUR).
+32,transport,12.00,APPROVED,Public transport is always approved. The claim matches the document from AutoLinija Sever d.o.o. (12.00 EUR).
+33,transport,12.00,MANUAL_REVIEW,"The taxi ride was at 03:10 on 2026-12-12, which is unusual for business. Check with the employee what the ride was for."
+34,equipment,150.00,APPROVED,Equipment purchase within the 200 EUR limit. The claim matches the document from TechShop d.o.o. (150.00 EUR).
+35,software,-12.00,MANUAL_REVIEW,This is a credit note (CloudNote Ltd). Check that the original purchase was reimbursed and that the refund is deducted.
+36,services,120.00,APPROVED,Services purchase within the 200 EUR limit. The claim matches the document from Voznja Car Dealership Ltd (120.00 EUR).
+37,transport,59.90,APPROVED,Public transport is always approved. The claim matches the document from RailConnect GmbH (59.90 EUR).
+38,software,12.00,APPROVED,Software purchase within the 200 EUR limit. The claim matches the document from CloudNote Ltd (12.00 EUR).
+39,transport,30.00,APPROVED,Public transport is always approved. The claim matches the document from GSP Linija d.o.o. (30.00 EUR).
+40,meal,6.00,APPROVED,Meal within the 30 EUR limit. The claim matches the document from Zlatni Klas Bakery (6.00 EUR).
